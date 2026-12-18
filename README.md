@@ -2,9 +2,6 @@
 
 **Interactive dashboard:** https://talha-fakhar.github.io/bowling-green-polis-consensus/.
 
-**Course:** Term project, MIAGE 2IS, Université Toulouse Capitole
-**Authors:** Talha Fakhar, QuynhAnh Hoang, Ayesha Muzammil
-
 ## What this project does
 
 In February 2018, residents of Bowling Green and Warren County (Kentucky) took part in an online deliberation on Pol.is. They wrote short statements and voted agree, disagree or pass on each other's statements. The question asked was: *What do you believe should change in Bowling Green / Warren County in order to make it a better place to live, work and spend time?*
