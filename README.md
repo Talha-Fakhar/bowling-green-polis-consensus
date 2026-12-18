@@ -1,6 +1,6 @@
 # Where does Bowling Green agree? Pol.is deliberation analysis
 
-**Interactive dashboard:** https://talha-fakhar.github.io/bowling-green-polis-consensus/ (needs GitHub Pages enabled: Settings > Pages > Deploy from branch `main`, folder `/ (root)`).
+**Interactive dashboard:** https://talha-fakhar.github.io/bowling-green-polis-consensus/.
 
 **Course:** Term project, MIAGE 2IS, Université Toulouse Capitole
 **Authors:** Talha Fakhar, QuynhAnh Hoang, Ayesha Muzammil
