@@ -6,7 +6,7 @@
 
 In February 2018, residents of Bowling Green and Warren County (Kentucky) took part in an online deliberation on Pol.is. They wrote short statements and voted agree, disagree or pass on each other's statements. The question asked was: *What do you believe should change in Bowling Green / Warren County in order to make it a better place to live, work and spend time?*
 
-We analyse the votes to answer three questions:
+I analyse the votes to answer three questions:
 
 1. Do residents split into clear camps, or do opinions form a spectrum?
 2. Which statements unite the two opinion groups, and which divide them?
@@ -55,15 +55,15 @@ The 5 CSV files are not included: download them from the Pol.is open data reposi
 - **Standardising:** snake_case column names, one name per concept (`participant_id`, `statement_id`), UTC datetimes.
 - **Cleaning:** keep each person's latest vote per statement (226,148 rows become 225,524), keep approved statements only, keep people with at least 20 votes for the map.
 - **Opinion map:** centre every statement, fill blanks with 0, then PCA. Centring matters: without it the first axis just measures how many votes a person cast. k-means is used only as a check against the Pol.is groups (adjusted Rand index 0.65).
-- **Groups:** the two Pol.is groups come from the dataset; we compare their agree, disagree and pass rates (rates, not counts, because older statements collected more votes).
+- **Groups:** the two Pol.is groups come from the dataset; I compare their agree, disagree and pass rates (rates, not counts, because older statements collected more votes).
 - **Consensus and polarization:** agree rate is agree divided by all votes, passes included. Consensus: both groups at least 60%. Polarizing: gap of at least 50 points. These thresholds are our choice.
 - **Themes:** 12 themes from hand-made keyword lists (about 80% of statements tagged).
 - **Text vs votes:** TF-IDF cosine similarity of statement pairs compared with the similarity of their centred votes.
 
 ## Limitations
 
-- We only worked on the dataset provided to us, and we have limited data: about 2,000 participants, one conversation, no outside data. Results describe these participants.
-- The data is anonymous and has no demographics, so we cannot say who the groups are.
+- I only worked on the dataset provided to us, and I have limited data: about 2,000 participants, one conversation, no outside data. Results describe these participants.
+- The data is anonymous and has no demographics, so I cannot say who the groups are.
 - Pol.is gives two groups here; a different number of groups would change some results.
 - Themes come from keyword lists and are approximate. Consensus and polarization thresholds are our choice.
 
